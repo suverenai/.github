@@ -28,7 +28,7 @@ AI app ──► Gateway (each computer) ──► your systems (email, calendar
 
 **Phones** (optional): they must reach both names, for example over your VPN.
 
-**Network:** each gateway talks to your Authority Server, and to `registry.npmjs.org` once an hour for the newest version number.
+**Network:** each gateway talks to your Authority Server. A gateway installed with npm also downloads its connectors from `registry.npmjs.org` at first start, and checks there once an hour for a new version. The Windows installer has the connectors inside.
 
 ## Install, in this order
 
@@ -36,10 +36,11 @@ AI app ──► Gateway (each computer) ──► your systems (email, calendar
 |---|---|---|
 | 1 | Install the Authority Server and register the administrator passkey | [Install kit](https://github.com/suverenai/suveren-authority-server/blob/main/deploy/compose/README.md) |
 | 2 | Add the people who will use it | [The `suveren-as` command](https://github.com/suverenai/suveren-authority-server#the-suveren-as-command) |
-| 3 | Prepare the gateway settings: server address, managed updates, team | [IT settings](https://github.com/suverenai/suveren-gateway/blob/main/docs/managed-settings.md) |
-| 4 | Install the gateway on each computer | [Windows guide for IT](https://github.com/suverenai/suveren-gateway/blob/main/docs/windows-it-guide.md) · [npm](https://github.com/suverenai/suveren-gateway#option-b--npm) |
-| 5 | First run, by each person: connect, unlock password, master code, phone | [First run](https://github.com/suverenai/suveren-gateway#first-run) |
-| 6 | Connect the AI app and close its other access | [Setup guide](https://www.suveren.ai/setup-guide.txt) · [Security for IT](https://www.suveren.ai/security) |
+| 3 | Switch on each area for the team: on the server, Team → Profiles → Configure (for example email) → under "May create mandates" choose who → Save. Until then nobody can give the AI a mandate in that area. | On the server |
+| 4 | Prepare the gateway settings: server address, managed updates, team. The team's id is on the server's Team page. | [IT settings](https://github.com/suverenai/suveren-gateway/blob/main/docs/managed-settings.md) |
+| 5 | Install the gateway on each computer | [Windows guide for IT](https://github.com/suverenai/suveren-gateway/blob/main/docs/windows-it-guide.md) · [npm](https://github.com/suverenai/suveren-gateway#option-b--npm) |
+| 6 | First run, by each person: connect, unlock password, master code, phone | [First run](https://github.com/suverenai/suveren-gateway#first-run) |
+| 7 | Connect the AI app and close its other access | [Setup guide](https://www.suveren.ai/setup-guide.txt) · [Security for IT](https://www.suveren.ai/security) |
 
 ## Running it
 
