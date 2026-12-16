@@ -36,7 +36,7 @@ AI app ──► Gateway (each computer) ──► your systems (email, calendar
 |---|---|---|
 | 1 | Install the Authority Server and register the administrator passkey | [Install kit](https://github.com/suverenai/suveren-authority-server/blob/main/deploy/compose/README.md) |
 | 2 | Add the people who will use it | [The `suveren-as` command](https://github.com/suverenai/suveren-authority-server#the-suveren-as-command) |
-| 3 | Switch on each area for the team: on the server, Team → Profiles → Configure (for example email) → under "May create mandates" choose who → Save. Until then nobody can give the AI a mandate in that area. | On the server |
+| 3 | Switch on each area for the team: on the server, Team → Profiles → Configure (for example email) → under "May create mandates" choose who → Save. Until then nobody can give the AI a mandate in that area. Only a person who has connected a gateway or a phone can be named as an approver. Name approvers after they have connected. | On the server |
 | 4 | Prepare the gateway settings: server address, managed updates, team. The team's id is on the server's Team page. | [IT settings](https://github.com/suverenai/suveren-gateway/blob/main/docs/managed-settings.md) |
 | 5 | Install the gateway on each computer | [Windows guide for IT](https://github.com/suverenai/suveren-gateway/blob/main/docs/windows-it-guide.md) · [npm](https://github.com/suverenai/suveren-gateway#option-b--npm) |
 | 6 | First run, by each person: connect, unlock password, master code, phone | [First run](https://github.com/suverenai/suveren-gateway#first-run) |
