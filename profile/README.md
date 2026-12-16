@@ -48,6 +48,8 @@ Backup and restore, updates, certificate renewal, a lost administrator key or pa
 
 Update the Authority Server first, then the gateways.
 
+Start with every action on review and low limits. Switch an action to automatic only after people have seen it work correctly for a while. Suveren checks that an action is allowed, not that its content is right.
+
 ## What it does not protect against
 
 Suveren checks only what the AI does through the gateway. Other access the AI has, or a program that controls the computer, is outside it. [The full list](https://github.com/suverenai/suveren-gateway#what-suveren-does-not-protect-against).
